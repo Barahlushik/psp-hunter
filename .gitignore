@@ -1,0 +1,10 @@
+# Java
+/backend/java-services/**/target/
+/backend/java-services/**/.mvn/
+/backend/java-services/**/.idea/
+/backend/java-services/**/*.iml
+
+# Go
+/backend/go-services/**/bin/
+/backend/go-services/**/vendor/
+/backend/go-services/**/*.exe
